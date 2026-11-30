@@ -185,6 +185,12 @@ nav a:hover {
 }
  
 main img {
-    width: 50%;
-    height: 50%;
+  width: 50%;
+  height: 50%;
+}
+
+.wireframe {
+  width: 30%;
+  height: 30%;
+  margin-top: 100px;
 }

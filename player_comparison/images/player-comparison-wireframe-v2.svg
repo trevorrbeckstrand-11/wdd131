@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1080" viewBox="0 0 1500 1080">
+  <rect width="1500" height="1080" fill="#fafafa"/>
+  <g fill="none" stroke="#444" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M58 58 Q420 50 770 58 T1440 56"/>
+    <path d="M62 63 Q420 55 770 63 T1436 61" stroke="#999" stroke-width="1"/>
+    <path d="M58 101 Q420 95 770 101 T1440 99" stroke="#999" stroke-width="2" stroke-dasharray="7 8"/>
+    <rect x="58" y="120" width="385" height="880" rx="18" transform="rotate(-1 250 560)"/>
+    <rect x="520" y="120" width="900" height="760" rx="10" transform="rotate(.4 970 500)"/>
+    <rect x="78" y="145" width="345" height="74" transform="rotate(-1 250 180)"/>
+    <rect x="545" y="145" width="850" height="72"/>
+    <path d="M94 260 Q250 254 407 260"/><path d="M94 265 Q250 259 407 265" stroke="#999" stroke-width="1"/>
+    <path d="M565 260 Q970 254 1375 260"/><path d="M565 266 Q970 260 1375 266" stroke="#999" stroke-width="1"/>
+    <rect x="94" y="280" width="300" height="34" rx="16"/><path d="M190 280 v34 M290 280 v34"/>
+    <rect x="94" y="342" width="135" height="34"/><rect x="250" y="342" width="144" height="34"/>
+    <rect x="94" y="400" width="300" height="34"/><path d="M95 435 Q245 429 394 435"/>
+    <rect x="565" y="285" width="250" height="34"/><rect x="840" y="285" width="250" height="34"/><rect x="1115" y="285" width="260" height="34"/>
+    <path d="M565 350 Q970 344 1375 350"/><path d="M565 355 Q970 349 1375 355" stroke="#999" stroke-width="1"/>
+    <rect x="565" y="390" width="810" height="55"/>
+    <rect x="585" y="485" width="370" height="285" rx="8" transform="rotate(-.7 770 625)"/>
+    <rect x="985" y="485" width="370" height="285" rx="8" transform="rotate(.7 1170 625)"/>
+    <path d="M605 545 Q770 538 935 545"/><path d="M1005 545 Q1170 538 1335 545"/>
+    <path d="M605 650 Q770 643 935 650" stroke="#999" stroke-width="2" stroke-dasharray="5 7"/><path d="M1005 650 Q1170 643 1335 650" stroke="#999" stroke-width="2" stroke-dasharray="5 7"/>
+    <rect x="605" y="690" width="145" height="32"/><rect x="790" y="690" width="145" height="32"/><rect x="1005" y="690" width="145" height="32"/><rect x="1190" y="690" width="145" height="32"/>
+    <path d="M585 810 Q970 804 1355 810"/><path d="M585 816 Q970 810 1355 816" stroke="#999" stroke-width="1"/>
+  </g>
+  <g fill="#444" font-family="Arial, sans-serif">
+    <text x="72" y="43" font-size="25" font-weight="700">BASELINE STATS — WIREFRAME</text>
+    <text x="72" y="88" font-size="15">Mobile-first player comparison page</text>
+    <text x="92" y="185" font-family="Georgia" font-size="25" font-weight="700">Baseline Stats</text>
+    <text x="92" y="207" font-size="11">PLAYER COMPARISON</text>
+    <text x="94" y="252" font-size="13">COURT THEME</text><text x="118" y="302" font-size="12">HARD</text><text x="220" y="302" font-size="12">CLAY</text><text x="320" y="302" font-size="12">GRASS</text>
+    <text x="94" y="364" font-size="12">SEASON</text><text x="250" y="364" font-size="12">SELECT TWO PLAYERS</text><text x="212" y="421" font-size="12" font-weight="700">COMPARE</text>
+    <text x="92" y="475" font-size="17" font-weight="700">PLAYER ONE CARD</text>
+    <text x="108" y="525" font-size="18" font-weight="700">Player One</text><text x="108" y="565" font-size="13">Country: ________</text><text x="108" y="594" font-size="13">Ranking: ________</text><text x="108" y="623" font-size="13">Points: ________</text><text x="108" y="673" font-size="13">Height: ____ cm</text><text x="108" y="702" font-size="13">Hand: ________</text><text x="108" y="731" font-size="13">Tournament wins: ____</text><text x="108" y="760" font-size="13">Racket: __________</text><text x="108" y="810" font-size="12">Footer / source</text>
+    <text x="565" y="194" font-family="Georgia" font-size="29" font-weight="700">Baseline Stats</text><text x="1160" y="191" font-size="13">COMPARE PLAYERS</text>
+    <text x="565" y="254" font-size="13">COURT THEME</text><text x="604" y="307" font-size="12">HARD</text><text x="874" y="307" font-size="12">CLAY</text><text x="1150" y="307" font-size="12">GRASS</text>
+    <text x="565" y="308" font-size="12">SEASON</text><text x="840" y="308" font-size="12">PLAYER ONE</text><text x="1115" y="308" font-size="12">PLAYER TWO</text><text x="887" y="425" font-size="13" font-weight="700">COMPARE PLAYERS</text>
+    <text x="585" y="525" font-size="19" font-weight="700">PLAYER ONE</text><text x="1005" y="525" font-size="19" font-weight="700">PLAYER TWO</text>
+    <text x="605" y="578" font-size="14">Country: __________</text><text x="1005" y="578" font-size="14">Country: __________</text>
+    <text x="605" y="610" font-size="14">Final ranking: _____</text><text x="1005" y="610" font-size="14">Final ranking: _____</text>
+    <text x="605" y="642" font-size="14">Final points: _____</text><text x="1005" y="642" font-size="14">Final points: _____</text>
+    <text x="622" y="712" font-size="12">Height</text><text x="807" y="712" font-size="12">Hand</text><text x="1022" y="712" font-size="12">Height</text><text x="1207" y="712" font-size="12">Hand</text>
+    <text x="585" y="850" font-size="12">Tournament wins: total • surface • tournament type</text>
+  </g>
+</svg>

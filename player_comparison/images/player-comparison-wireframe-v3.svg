@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1040" viewBox="0 0 1500 1040">
+  <rect width="1500" height="1040" fill="#fafafa"/>
+  <g fill="none" stroke="#444" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="55" y="95" width="390" height="875" rx="16" transform="rotate(-.7 250 530)"/>
+    <rect x="520" y="95" width="900" height="790" rx="10" transform="rotate(.35 970 490)"/>
+    <rect x="75" y="120" width="350" height="75" transform="rotate(-.7 250 157)"/>
+    <rect x="545" y="120" width="850" height="75"/>
+    <rect x="90" y="225" width="300" height="38" rx="19"/>
+    <path d="M190 225v38M290 225v38"/>
+    <rect x="90" y="290" width="300" height="38"/>
+    <rect x="90" y="345" width="142" height="38"/><rect x="248" y="345" width="142" height="38"/>
+    <rect x="90" y="400" width="300" height="38"/>
+    <rect x="90" y="470" width="300" height="440"/>
+    <rect x="90" y="470" width="300" height="46" fill="#ddd"/>
+    <path d="M90 570h300M90 625h300M90 680h300M90 735h300M90 790h300M90 845h300" stroke="#999" stroke-width="2"/>
+    <path d="M210 470v440M300 470v440"/>
+    <rect x="545" y="220" width="850" height="44" rx="22"/>
+    <path d="M830 220v44M1115 220v44"/>
+    <rect x="545" y="290" width="270" height="40"/>
+    <rect x="835" y="290" width="270" height="40"/>
+    <rect x="1125" y="290" width="270" height="40"/>
+    <rect x="545" y="355" width="850" height="40"/>
+    <rect x="545" y="430" width="850" height="400"/>
+    <rect x="545" y="430" width="850" height="48" fill="#ddd"/>
+    <path d="M545 528h850M545 578h850M545 628h850M545 678h850M545 728h850M545 778h850" stroke="#999" stroke-width="2"/>
+    <path d="M895 430v400M1145 430v400"/>
+  </g>
+  <g fill="#444" font-family="Arial, sans-serif">
+    <text x="72" y="65" font-size="18" font-weight="700">MOBILE — 390px</text>
+    <text x="540" y="65" font-size="18" font-weight="700">DESKTOP — 1200px</text>
+    <text x="105" y="165" font-size="12">BASELINE STATS / LOGO</text>
+    <text x="575" y="165" font-size="12">BASELINE STATS / LOGO</text>
+    <text x="105" y="249" font-size="12" font-weight="700">COURT THEME</text>
+    <text x="205" y="249" font-size="11">HARD</text><text x="305" y="249" font-size="11">CLAY</text><text x="355" y="249" font-size="11">GRASS</text>
+    <text x="105" y="314" font-size="11">PLAYER 1</text><text x="263" y="314" font-size="11">PLAYER 2</text>
+    <text x="105" y="369" font-size="11">SEASON</text><text x="263" y="369" font-size="11">SELECT YEAR</text>
+    <text x="180" y="424" font-size="11" font-weight="700">COMPARE</text>
+    <text x="98" y="499" font-size="11" font-weight="700">STATISTIC</text><text x="223" y="499" font-size="11" font-weight="700">PLAYER 1</text><text x="313" y="499" font-size="11" font-weight="700">PLAYER 2</text>
+    <text x="98" y="555" font-size="10">GRAND SLAM WINS</text><text x="98" y="610" font-size="10">MASTERS 1000 WINS</text><text x="98" y="665" font-size="10">ATP 500 WINS</text><text x="98" y="720" font-size="10">CLAY COURT WINS</text><text x="98" y="775" font-size="10">GRASS COURT WINS</text><text x="98" y="830" font-size="10">HARD COURT WINS</text><text x="98" y="885" font-size="10">TOTAL WINS</text>
+    <text x="223" y="555" font-size="11">___</text><text x="313" y="555" font-size="11">___</text><text x="223" y="610" font-size="11">___</text><text x="313" y="610" font-size="11">___</text><text x="223" y="665" font-size="11">___</text><text x="313" y="665" font-size="11">___</text><text x="223" y="720" font-size="11">___</text><text x="313" y="720" font-size="11">___</text><text x="223" y="775" font-size="11">___</text><text x="313" y="775" font-size="11">___</text><text x="223" y="830" font-size="11">___</text><text x="313" y="830" font-size="11">___</text><text x="223" y="885" font-size="11">___</text><text x="313" y="885" font-size="11">___</text>
+    <text x="575" y="247" font-size="12" font-weight="700">COURT THEME</text><text x="665" y="247" font-size="11">HARD</text><text x="945" y="247" font-size="11">CLAY</text><text x="1230" y="247" font-size="11">GRASS</text>
+    <text x="575" y="315" font-size="11">PLAYER 1</text><text x="865" y="315" font-size="11">PLAYER 2</text><text x="1155" y="315" font-size="11">SEASON</text>
+    <text x="575" y="380" font-size="11">SELECT PLAYER</text><text x="865" y="380" font-size="11">SELECT PLAYER</text><text x="1155" y="380" font-size="11">SELECT YEAR</text>
+    <text x="895" y="456" font-size="12" font-weight="700">COMPARE PLAYERS</text>
+    <text x="565" y="462" font-size="12" font-weight="700">STATISTIC</text><text x="945" y="462" font-size="12" font-weight="700">PLAYER 1</text><text x="1195" y="462" font-size="12" font-weight="700">PLAYER 2</text>
+    <text x="565" y="515" font-size="12">GRAND SLAM WINS</text><text x="565" y="565" font-size="12">MASTERS 1000 WINS</text><text x="565" y="615" font-size="12">ATP 500 WINS</text><text x="565" y="665" font-size="12">CLAY COURT WINS</text><text x="565" y="715" font-size="12">GRASS COURT WINS</text><text x="565" y="765" font-size="12">HARD COURT WINS</text><text x="565" y="815" font-size="12">TOTAL WINS</text>
+    <text x="945" y="515" font-size="12">___</text><text x="1195" y="515" font-size="12">___</text><text x="945" y="565" font-size="12">___</text><text x="1195" y="565" font-size="12">___</text><text x="945" y="615" font-size="12">___</text><text x="1195" y="615" font-size="12">___</text><text x="945" y="665" font-size="12">___</text><text x="1195" y="665" font-size="12">___</text><text x="945" y="715" font-size="12">___</text><text x="1195" y="715" font-size="12">___</text><text x="945" y="765" font-size="12">___</text><text x="1195" y="765" font-size="12">___</text><text x="945" y="815" font-size="12">___</text><text x="1195" y="815" font-size="12">___</text>
+  </g>
+</svg>
