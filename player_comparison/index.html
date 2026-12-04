@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="styles.css" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Baseline Stats</h1>
+        <hr>
+    </header>
+    <main>
+        <div class="main-header">
+            <h2>Compare tennis players</h2>
+            <p>Choose two tennis players and a season to compare tournament wins</p>
+        </div>
+        <form id="selections-form">
+            <div class="player-selection-table">
+                <label for="player-one">Player 1</label>
+                <select id="player-one" name="player-one" required>
+                    <option value="">Select a player</option>
+                    <option value="1">Novak Djokovic</option>
+                    <option value="2">Roger Federer</option>
+                    <option value="3">Rafael Nadal</option>
+                    <option value="4">Andy Murray</option>
+                    <option value="5">Carlos Alcaraz</option>
+                    <option value="6">Jannik Sinner</option>
+                    <option value="7">Daniil Medvedev</option>
+                    <option value="8">Alexander Zverev</option>
+                    <option value="9">Stefanos Tsitsipas</option>
+                    <option value="10">Casper Ruud</option>
+                    <option value="11">Andrey Rublev</option>
+                    <option value="12">Taylor Fritz</option>
+                    <option value="13">Grigor Dimitrov</option>
+                    <option value="14">Milos Raonic</option>
+                    <option value="15">Dominic Theim</option>
+                </select>
+            </div>
+            <div class="player-selection-table">
+                <label for="player-two">Player 2</label>
+                <select id="player-two" name="player-two" required>
+                    <option value="">Select a player</option>
+                    <option value="1">Novak Djokovic</option>
+                    <option value="2">Roger Federer</option>
+                    <option value="3">Rafael Nadal</option>
+                    <option value="4">Andy Murray</option>
+                    <option value="5">Carlos Alcaraz</option>
+                    <option value="6">Jannik Sinner</option>
+                    <option value="7">Daniil Medvedev</option>
+                    <option value="8">Alexander Zverev</option>
+                    <option value="9">Stefanos Tsitsipas</option>
+                    <option value="10">Casper Ruud</option>
+                    <option value="11">Andrey Rublev</option>
+                    <option value="12">Taylor Fritz</option>
+                    <option value="13">Grigor Dimitrov</option>
+                    <option value="14">Milos Raonic</option>
+                    <option value="15">Dominic Theim</option>
+                </select>
+            </div>
+            <div class="season-selection-table">
+                <label for="season">Season</label>
+                <select id="season" name="season" required>
+                    <option value="">Select season year</option>
+                    <option value="2016">2016</option>
+                    <option value="2017">2017</option>
+                    <option value="2018">2018</option>
+                    <option value="2019">2019</option>
+                    <option value="2020">2020</option>
+                    <option value="2021">2021</option>
+                    <option value="2022">2022</option>
+                    <option value="2023">2023</option>
+                    <option value="2024">2024</option>
+                    <option value="2025">2025</option>
+                    <option value="2026">2026</option>
+                    <option value="All Seasons">All Seasons</option>
+                </select>
+            </div>
+            <button type="submit">Compare</button>
+        </form>
+
+        <section id="player-one-card" class="player-card"></section>
+
+        <section id="player-two-card" class="player-card"></section>
+
+        <div class="results-table">
+
+        </div>
+    </main>
+    <footer>
+        <p>@2026 Baseline Stats</p>
+    </footer>
+</body>
+</html>

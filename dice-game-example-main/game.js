@@ -1,3 +1,5 @@
+// localStorage.setItem("username", "billybob");
+
 // 1. Add event listener to the button
 button = document.querySelector("#rollButton");
 
