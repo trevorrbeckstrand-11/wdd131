@@ -9,19 +9,20 @@
 </head>
 <body>
     <header>
-        <h1>Baseline Stats</h1>
+        <h1>BASELINE STATS</h1>
         <hr>
     </header>
     <main>
         <div class="main-header">
             <h2>Compare tennis players</h2>
             <p>Choose two tennis players and a season to compare tournament wins</p>
+            <p>Stats are from the last decade of play (2016 - 2026)</p>
         </div>
         <form id="selections-form">
             <div class="player-selection-table">
-                <label for="player-one">Player 1</label>
+                <label id="player-one-label" for="player-one">Player 1</label>
                 <select id="player-one" name="player-one" required>
-                    <option value="">Select a player</option>
+                    <option id="option-one" value="">Select a player</option>
                     <option value="1">Novak Djokovic</option>
                     <option value="2">Roger Federer</option>
                     <option value="3">Rafael Nadal</option>
@@ -40,9 +41,9 @@
                 </select>
             </div>
             <div class="player-selection-table">
-                <label for="player-two">Player 2</label>
+                <label id="player-two-label" for="player-two">Player 2</label>
                 <select id="player-two" name="player-two" required>
-                    <option value="">Select a player</option>
+                    <option id="option-two" value="">Select a player</option>
                     <option value="1">Novak Djokovic</option>
                     <option value="2">Roger Federer</option>
                     <option value="3">Rafael Nadal</option>
@@ -78,12 +79,16 @@
                     <option value="All Seasons">All Seasons</option>
                 </select>
             </div>
-            <button type="submit">Compare</button>
+            <button type="submit">COMPARE</button>
         </form>
 
-        <section id="player-one-card" class="player-card"></section>
+        <section id="player-cards">
 
-        <section id="player-two-card" class="player-card"></section>
+            <section id="player-one-card" class="player-card"></section>
+
+            <section id="player-two-card" class="player-card"></section>
+
+        </section>
 
         <div class="results-table">
 

@@ -163,35 +163,35 @@ function createPlayerStatsTable(playerOneId, playerTwoId, selectedSeason) {
 
     resultsTable.innerHTML += `
         <table>
-            <tr>
-                <th>Metric</th>
-                <th>${playerOneStats.player_name}</th>
-                <th>${playerTwoStats.player_name}</th>
+            <tr id="table-header">
+                <th class="one">${playerOneStats.player_name}</th>
+                <th class="metric">vs</th>
+                <th class="two">${playerTwoStats.player_name}</th>
             </tr>
             <tr>
-                <th>Grand Slam Wins</th>
-                <td>${playerOneStats.grand_slam_wins}</td>
-                <td>${playerTwoStats.grand_slam_wins}</td>
+                <td class="one">${playerOneStats.grand_slam_wins}</td>
+                <th class="metric">Grand Slam Wins</th>
+                <td class="two">${playerTwoStats.grand_slam_wins}</td>
             </tr>
             <tr>
-                <th>Masters 1000 Wins</th>
-                <td>${playerOneStats.masters1000_wins}</td>
-                <td>${playerTwoStats.masters1000_wins}</td>
+                <td class="one">${playerOneStats.masters1000_wins}</td>
+                <th class="metric">Masters 1000 Wins</th>
+                <td class="two">${playerTwoStats.masters1000_wins}</td>
             </tr>
             <tr>
-                <th>ATP 500 Wins</th>
-                <td>${playerOneStats.atp500_wins}</td>
-                <td>${playerTwoStats.atp500_wins}</td>
+                <td class="one">${playerOneStats.atp500_wins}</td>
+                <th class="metric">ATP 500 Wins</th>
+                <td class="two">${playerTwoStats.atp500_wins}</td>
             </tr>
             <tr>
-                <th>Final Points</th>
-                <td>${playerOneStats.final_points}</td>
-                <td>${playerTwoStats.final_points}</td>
+                <td class="one">${playerOneStats.final_points}</td>
+                <th class="metric">Final Points</th>
+                <td class="two">${playerTwoStats.final_points}</td>
             </tr>
             <tr>
-                <th>Final Rank</th>
-                <td>${playerOneStats.final_ranking}</td>
-                <td>${playerTwoStats.final_ranking}</td>
+                <td class="one">${playerOneStats.final_ranking}</td>
+                <th class="metric">Final Rank</th>
+                <td class="two">${playerTwoStats.final_ranking}</td>
             </tr>
         </table>
     `
@@ -236,35 +236,35 @@ function countAllWins(playerId) {
 function createAllWinsTable(playerOneName, playerTwoName, playerOneTotalWins, playerTwoTotalWins) {
     resultsTable.innerHTML += `
         <table>
-            <tr>
-                <th>Metric</th>
-                <th>${playerOneName}</th>
-                <th>${playerTwoName}</th>
+            <tr id="table-header">
+                <th class="one">${playerOneName.toUpperCase()}</th>
+                <th class="metric">vs</th>
+                <th class="two">${playerTwoName.toUpperCase()}</th>
             </tr>
             <tr>
-                <th>Grand Slam Wins</th>
-                <td>${playerOneTotalWins.grandSlamWins}</td>
-                <td>${playerTwoTotalWins.grandSlamWins}</td>
+                <td class="one">${playerOneTotalWins.grandSlamWins}</td>
+                <th class="metric">Grand Slam Wins</th>
+                <td class="two">${playerTwoTotalWins.grandSlamWins}</td>
             </tr>
             <tr>
-                <th>Masters 1000 Wins</th>
-                <td>${playerOneTotalWins.mastersWins}</td>
-                <td>${playerTwoTotalWins.mastersWins}</td>
+                <td class="one">${playerOneTotalWins.mastersWins}</td>
+                <th class="metric">Masters 1000 Wins</th>
+                <td class="two">${playerTwoTotalWins.mastersWins}</td>
             </tr>
             <tr>
-                <th>ATP 500 Wins</th>
-                <td>${playerOneTotalWins.atpWins}</td>
-                <td>${playerTwoTotalWins.atpWins}</td>
+                <td class="one">${playerOneTotalWins.atpWins}</td>
+                <th class="metric">ATP 500 Wins</th>
+                <td class="two">${playerTwoTotalWins.atpWins}</td>
             </tr>
             <tr>
-                <th>Total Tracked Points</th>
-                <td>${playerOneTotalWins.points}</td>
-                <td>${playerTwoTotalWins.points}</td>
+                <td class="one">${playerOneTotalWins.points}</td>
+                <th class="metric">Total Tracked Points</th>
+                <td class="two">${playerTwoTotalWins.points}</td>
             </tr>
             <tr>
-                <th>Highest Tracked Rank</th>
-                <td>${playerOneTotalWins.bestRank}</td>
-                <td>${playerTwoTotalWins.bestRank}</td>
+                <td class="one">${playerOneTotalWins.bestRank}</td>
+                <th class="metric">Highest Tracked Rank</th>
+                <td class="two">${playerTwoTotalWins.bestRank}</td>
             </tr>
         </table>
     `
@@ -281,11 +281,11 @@ function displayPlayerImages(playerOneId, playerTwoId) {
     })
 
     playerOneCard.innerHTML = `
-        <img src="${playerOneImages.imgSrc}" alt="${playerOneImages.playerName} picture">
+        <img src="${playerOneImages.imgSrc}" id="player-one-img" alt="${playerOneImages.playerName} picture">
     `;
 
     playerTwoCard.innerHTML = `
-        <img src="${playerTwoImages.imgSrc}" alt="${playerTwoImages.playerName} picture">
+        <img src="${playerTwoImages.imgSrc}" id="player-two-img" alt="${playerTwoImages.playerName} picture">
     `;
 }
 
